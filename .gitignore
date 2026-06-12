@@ -1,0 +1,13 @@
+.venv/
+.env
+data/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+eval_results.json
+cost_tracker.json
+.DS_Store
+Thumbs.db
